@@ -1,0 +1,9 @@
+{
+  "train": 8489,
+  "dev": 1501,
+  "test": 3080,
+  "train_dropped_as_duplicates": 13,
+  "dev_dropped_as_duplicates": 0,
+  "n_labels": 77,
+  "seed": 42
+}
