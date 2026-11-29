@@ -1,0 +1,113 @@
+[
+  {
+    "split": "dev",
+    "rate": 0.1,
+    "seed": 1000,
+    "file": "dev_rate0.10_seed1000.csv"
+  },
+  {
+    "split": "test",
+    "rate": 0.05,
+    "seed": 0,
+    "file": "test_rate0.05_seed0.csv",
+    "mean_edits_per_message": 2.12
+  },
+  {
+    "split": "test",
+    "rate": 0.05,
+    "seed": 1,
+    "file": "test_rate0.05_seed1.csv",
+    "mean_edits_per_message": 2.11
+  },
+  {
+    "split": "test",
+    "rate": 0.05,
+    "seed": 2,
+    "file": "test_rate0.05_seed2.csv",
+    "mean_edits_per_message": 2.07
+  },
+  {
+    "split": "test",
+    "rate": 0.05,
+    "seed": 3,
+    "file": "test_rate0.05_seed3.csv",
+    "mean_edits_per_message": 2.11
+  },
+  {
+    "split": "test",
+    "rate": 0.05,
+    "seed": 4,
+    "file": "test_rate0.05_seed4.csv",
+    "mean_edits_per_message": 2.14
+  },
+  {
+    "split": "test",
+    "rate": 0.1,
+    "seed": 0,
+    "file": "test_rate0.10_seed0.csv",
+    "mean_edits_per_message": 4.2
+  },
+  {
+    "split": "test",
+    "rate": 0.1,
+    "seed": 1,
+    "file": "test_rate0.10_seed1.csv",
+    "mean_edits_per_message": 4.19
+  },
+  {
+    "split": "test",
+    "rate": 0.1,
+    "seed": 2,
+    "file": "test_rate0.10_seed2.csv",
+    "mean_edits_per_message": 4.15
+  },
+  {
+    "split": "test",
+    "rate": 0.1,
+    "seed": 3,
+    "file": "test_rate0.10_seed3.csv",
+    "mean_edits_per_message": 4.17
+  },
+  {
+    "split": "test",
+    "rate": 0.1,
+    "seed": 4,
+    "file": "test_rate0.10_seed4.csv",
+    "mean_edits_per_message": 4.16
+  },
+  {
+    "split": "test",
+    "rate": 0.2,
+    "seed": 0,
+    "file": "test_rate0.20_seed0.csv",
+    "mean_edits_per_message": 8.29
+  },
+  {
+    "split": "test",
+    "rate": 0.2,
+    "seed": 1,
+    "file": "test_rate0.20_seed1.csv",
+    "mean_edits_per_message": 8.28
+  },
+  {
+    "split": "test",
+    "rate": 0.2,
+    "seed": 2,
+    "file": "test_rate0.20_seed2.csv",
+    "mean_edits_per_message": 8.22
+  },
+  {
+    "split": "test",
+    "rate": 0.2,
+    "seed": 3,
+    "file": "test_rate0.20_seed3.csv",
+    "mean_edits_per_message": 8.23
+  },
+  {
+    "split": "test",
+    "rate": 0.2,
+    "seed": 4,
+    "file": "test_rate0.20_seed4.csv",
+    "mean_edits_per_message": 8.24
+  }
+]
