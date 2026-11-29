@@ -1,0 +1,8 @@
+# Tested with Python 3.13 on a 2-core CPU (no GPU).
+scikit-learn==1.9.1
+numpy
+pandas==3.0.5
+tokenizers==0.23.3
+PyYAML==6.0.3
+joblib==1.6.0
+pytest==9.1.1

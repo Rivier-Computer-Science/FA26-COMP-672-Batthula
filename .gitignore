@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Project-specific files
+.DS_Store
+# Raw data is re-downloadable with scripts/01_download_data.py
+data/raw/*.csv
+# Models are rebuilt by scripts/04_train.py (about 5 minutes)
+models/*.joblib
